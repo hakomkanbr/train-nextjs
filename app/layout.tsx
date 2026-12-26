@@ -23,7 +23,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <nav>navigation</nav>
+        <div className="border-b border-zinc-200 bg-zinc-50 px-4 py-2 +">
+          {children}
+        </div>
+      </body>
     </html>
   );
 }
